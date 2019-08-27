@@ -1,4 +1,5 @@
 Welcome to the python wiki!
+C:\tools\portablegit\bin
  1 git
    2 cd/
    3 cd\
